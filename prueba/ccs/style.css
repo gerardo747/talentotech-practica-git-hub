@@ -25,3 +25,33 @@ h3{
     background-color: rgb(0, 0, 0);
     font-size: 100px;
 }
+
+.body1{
+    background-image: url(../img/rama.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    h1{
+     color: rgb(68, 0, 255);
+    font-size: 90px;
+}
+
+h2{
+    color: rgb(225, 0, 255);
+    font-size: 50px;
+    background-color: aquamarine;
+
+
+}
+
+
+h3{
+    color: rgb(10, 1, 1);
+    background-color: rgb(209, 8, 8);
+    font-size: 25px;
+}
+
+
+
+}
+
